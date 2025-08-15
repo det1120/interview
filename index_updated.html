@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>InfoSec Manager • Interview Quick Card</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="page">
+    <header class="header">
+      <div class="title">
+        <h1>InfoSec Manager — Interview Quick Card</h1>
+        <p class="subtitle">Leadership Answers • Security Strategy • Technical Soundbites</p>
+      </div>
+      <div class="actions">
+        <button id="btnPrint" class="btn">Print</button>
+        <button id="btnCompact" class="btn">Compact</button>
+        <button id="btnCopy" class="btn">Copy All</button>
+      </div>
+    </header>
+
+    <section class="section" data-section="leadership">
+      <h2>Leadership Answers</h2>
+      <ul class="qa">
+        <li>
+          <span class="q">Tell me about yourself.</span>
+          <span class="a">“I’m an Information Security leader with over a decade of experience spanning network engineering, cybersecurity operations, and infrastructure management.
+I’ve led multi-site deployments of enterprise-grade firewalls, VPN architectures, and SIEM solutions across the Philippines, India, US, and Australia.
+My work includes building and maintaining high-availability security environments, leading incident response efforts, and aligning security controls with both business objectives and compliance frameworks such as ISO 27001 and NIST.
+I’m equally comfortable in the boardroom explaining risk in business terms and in the lab working alongside engineers to solve complex technical problems. Over the years, I’ve developed and mentored high-performing teams, implemented measurable KPIs, and built repeatable processes that raise an organization’s security maturity.”</span>
+        </li>
+        <li>
+          <span class="q">Why you for InfoSec Manager?</span>
+          <span class="a">I bring a rare balance of strategic leadership and hands-on technical expertise. I can define the security architecture, governance model, and risk management framework, then lead teams through execution with measurable results. I track success using clear metrics — such as reducing mean time to detect (MTTD) and mean time to respond (MTTR), improving patch SLA compliance, and closing audit findings within agreed timelines. My approach ensures the security function not only protects the organization but actively enables business agility and resilience.”</span>
+        </li>
+        <li>
+          <span class="q">Team management style?</span>
+          <span class="a">“I lead by setting clear KPIs and expectations, backed by well-documented runbooks and playbooks to drive consistency. I rotate on-call duties to prevent burnout, ensure cross-training so no single point of failure exists, and run blameless post-mortems to learn from incidents. I focus on open communication — translating technical risk into business language for executives, and ensuring engineers have the context they need to make informed decisions.”</span>
+        </li>
+        <li>
+          <span class="q">Handling incidents under pressure?</span>
+          <span class="a">I immediately activate the incident response plan, assign roles, and prioritize containment to minimize impact. I ensure evidence is preserved for root cause analysis and compliance. Throughout, I maintain a structured communication cadence — typically every 30–60 minutes — to keep stakeholders informed. Once the threat is eradicated and recovery is complete, I lead a post-incident review to capture lessons learned, assign action items, and strengthen our defenses.”.</span>
+        </li>
+        <li>
+          <span class="q">5‑year vision?</span>
+          <span class="a">“To operate a mature SOC and incident response function that delivers measurable reductions in organizational risk, backed by a team capable of autonomous, high-quality execution. I see myself guiding strategy at a regional or global level, fostering a proactive security culture, and ensuring our security posture consistently meets or exceeds industry benchmarks.”</span>
+        </li>
+      </ul>
+    </section>
+
+    <section class="section" data-section="strategy">
+      <h2>Security Strategy</h2>
+      <ul class="bullets">
+        <li><b>Risk‑first:</b> Asset inventory → threat modeling → control mapping (ISO 27001 / NIST CSF) → roadmap.</li>
+        <li><b>Layered controls:</b> Next‑gen firewalls (HA), IPS/IDS, robust VPN, endpoint EDR, least‑privilege, MFA, segmentation, secure logging.</li>
+        <li><b>Detection & response:</b> SIEM (ELK/TIG), curated alerts, use‑cases for auth anomalies, lateral movement, egress spikes; playbooks tested quarterly.</li>
+        <li><b>Vuln & patching:</b> Monthly cadence; risk‑based prioritization; SLA: critical ≤ 7 days; measure coverage & exceptions.</li>
+        <li><b>Resilience:</b> Backups (3‑2‑1), DR runbooks, HA/load‑balancing; failover tests at least semi‑annually.</li>
+        <li><b>Governance:</b> Policies/standards, access reviews, vendor risk, change control; audit readiness with evidence library.</li>
+        <li><b>Cloud:</b> Guardrails for AWS/Azure (CIS baselines, network ACLs, WAF, key mgmt), centralized logging, IaC reviews.</li>
+      </ul>
+    </section>
+
+    <section class="section" data-section="tech">
+      <h2>Key Technical Soundbites</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>Firewalls / ADC / VPN</h3>
+          <ul>
+            <li>FortiGate (HA), Palo Alto, Cisco ASA, Check Point</li>
+            <li>FortiADC, A10, F5 LTM — GSLB/WAF/SSL offload</li>
+            <li>IPsec & SSL VPN — multi‑region; cert‑based auth</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Routing & Switching</h3>
+          <ul>
+            <li>BGP, OSPF, EIGRP, IS‑IS; HSRP/VRRP/GLBP</li>
+            <li>Cisco L2/L3 incl. 9300/4500/Nexus/ACI</li>
+            <li>Segmentation, ACL strategy, NAT64/DNS64</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Monitoring / SIEM</h3>
+          <ul>
+            <li>ELK, TIG, Zabbix, Cacti, SolarWinds, MRTG</li>
+            <li>Dashboards & rules for auth abuse, VPN spikes, east‑west traffic</li>
+            <li>MTTD/MTTR tracking, alert fatigue reduction</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Servers & OS</h3>
+          <ul>
+            <li>Ubuntu/RHEL (security tool stacks), Windows Server (AD/DNS/DHCP)</li>
+            <li>Hardening baselines, syslog, time sync, patching</li>
+            <li>Backups & imaging (Clonezilla); log retention</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Cloud & Identity</h3>
+          <ul>
+            <li>AWS/Azure network security controls</li>
+            <li>MFA, least‑privilege, conditional access</li>
+            <li>Centralized logging; key management</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Certifications (selected)</h3>
+          <ul>
+            <li>CCNA, CompTIA CySA+, NSE1</li>
+            <li>A10 ADC Certified, others</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" data-section="stories">
+      <h2>Impact Stories (Use as Examples)</h2>
+      <ul class="stories">
+        <li><b>DC HA rollout:</b> Led FortiGate & FortiADC HA across multiple DCs; zero‑downtime migration; improved availability and reduced incident rate.</li>
+        <li><b>Multi‑site connectivity:</b> Built resilient IPsec/SSL VPN across PH/IN/US/AU; standardized configs and monitoring.</li>
+        <li><b>Open‑source SIEM:</b> Deployed ELK/TIG on Ubuntu; created use‑cases and dashboards; faster detection and audit reporting.</li>
+      </ul>
+    </section>
+
+    <footer class="footer">
+      <small>Tip: Star the 3 stories most relevant to the job and practice aloud twice.</small>
+    </footer>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

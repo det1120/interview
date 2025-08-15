@@ -1,0 +1,163 @@
+/* styles.css — InfoSec Manager Interview Quick Card */
+:root {
+  --bg: #0b0f14;
+  --panel: #121821;
+  --ink: #e8eef6;
+  --muted: #9fb3c8;
+  --accent: #6ee7ff;
+  --accent-soft: rgba(110,231,255,0.15);
+  --ring: #1f2a37;
+}
+
+* { box-sizing: border-box; }
+
+html, body { height: 100%; }
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Inter, Arial, sans-serif;
+  color: var(--ink);
+  background: radial-gradient(1200px 800px at 10% 10%, #0f1722, var(--bg));
+  line-height: 1.45;
+}
+
+.page {
+  max-width: 1024px;
+  margin: 24px auto;
+  padding: 16px;
+}
+
+.header {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  background: linear-gradient(180deg, rgba(255,255,255,0.04), rgba(255,255,255,0.02));
+  border: 1px solid var(--ring);
+  border-radius: 16px;
+  padding: 16px 20px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+}
+
+.title h1 {
+  margin: 0 0 4px;
+  font-size: 20px;
+  letter-spacing: 0.2px;
+}
+
+.subtitle {
+  margin: 0;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.actions {
+  display: flex;
+  gap: 8px;
+}
+
+.btn {
+  border: 1px solid var(--ring);
+  background: #0f1520;
+  color: var(--ink);
+  padding: 8px 12px;
+  border-radius: 10px;
+  font-size: 13px;
+  cursor: pointer;
+  transition: transform 0.05s ease, background 0.2s ease, border-color 0.2s ease;
+}
+
+.btn:hover { background: #111a28; border-color: #253041; }
+.btn:active { transform: translateY(1px); }
+
+.section {
+  margin-top: 18px;
+  background: var(--panel);
+  border: 1px solid var(--ring);
+  border-radius: 16px;
+  padding: 16px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.25);
+}
+
+.section h2 {
+  display: inline-block;
+  margin: 0 0 12px;
+  padding: 6px 10px;
+  border-radius: 10px;
+  font-size: 16px;
+  background: var(--accent-soft);
+  color: var(--ink);
+  border: 1px solid #1f3948;
+}
+
+.qa, .bullets, .stories { margin: 0; padding-left: 16px; }
+
+.qa li, .bullets li, .stories li { margin-bottom: 8px; }
+
+.q {
+  display: block;
+  font-weight: 600;
+}
+
+.a {
+  display: block;
+  color: var(--muted);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+}
+
+.card {
+  border: 1px solid var(--ring);
+  border-radius: 14px;
+  padding: 12px;
+  background: #0f1520;
+}
+
+.card h3 {
+  margin: 0 0 6px;
+  font-size: 14px;
+  color: var(--accent);
+}
+
+.card ul {
+  margin: 0;
+  padding-left: 18px;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.footer {
+  display: flex;
+  justify-content: center;
+  margin: 16px 0 4px;
+  color: var(--muted);
+}
+
+.compact .q { display: inline; margin-right: 6px; }
+.compact .qa li { margin-bottom: 4px; }
+.compact .section { padding: 12px; }
+.compact .card { padding: 10px; }
+.compact .title h1 { font-size: 18px; }
+
+@media (max-width: 840px) {
+  .grid { grid-template-columns: 1fr 1fr; }
+}
+
+@media (max-width: 560px) {
+  .grid { grid-template-columns: 1fr; }
+  .actions { width: 100%; }
+}
+
+@media print {
+  body { background: white; color: #111; }
+  .page { max-width: none; margin: 0; padding: 0; }
+  .header, .section { border: none; box-shadow: none; }
+  .btn, .actions { display: none !important; }
+  .subtitle { color: #333; }
+  .section { break-inside: avoid; }
+}
